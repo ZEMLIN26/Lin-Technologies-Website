@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Intake | LIN TECHNOLOGIES</title>
+<meta name="description" content="Tell LIN TECHNOLOGIES about your project. Submit the intake form and we'll follow up with next steps.">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/icon.svg" alt="LIN TECHNOLOGIES logo">
+      <span class="logo-text">
+        <span class="logo-main">LIN</span>
+        <span class="logo-sub">TECHNOLOGIES</span>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Client Intake</a>
+      <a href="about.html">About</a>
+    </div>
+    <a href="contact.html" class="btn btn-primary nav-cta">Start a Project</a>
+  </div>
+</nav>
+
+<section style="padding-top:64px;">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Client Intake</span>
+      <h2>Tell us about your project</h2>
+      <p>Fill out the form below and we'll follow up by email with next steps and an estimate. Most inquiries receive a response within 1&ndash;2 business days.</p>
+    </div>
+
+    <form id="intake-form" class="form-wrap">
+      <div class="contact-grid">
+        <div class="form-row">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="from_name" placeholder="Jane Doe" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="from_email" placeholder="jane@example.com" required>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <div class="form-row">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" required>
+        </div>
+        <div class="form-row">
+          <label for="location">Location</label>
+          <input type="text" id="location" name="location" placeholder="City, Country" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <label for="message">What do you need help with?</label>
+        <textarea id="message" name="message" placeholder="Describe your project, goals, and timeline..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-large" id="submit-btn" style="width:100%;">Submit Request</button>
+      <p class="form-note">Submitting this form sends your request directly to LIN TECHNOLOGIES via email.</p>
+      <p class="form-status" id="form-status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/icon.svg" alt="LIN TECHNOLOGIES logo">
+        <span class="logo-text">
+          <span class="logo-main">LIN</span>
+          <span class="logo-sub">TECHNOLOGIES</span>
+        </span>
+      </a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Client Intake</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+    <p class="footer-copy">&copy; 2026 LIN TECHNOLOGIES &mdash; a trade name of 15516871 Canada Inc. Based in Ottawa, Ontario, Canada. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- EmailJS SDK: sends the form directly from the browser, no backend required -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
